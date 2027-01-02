@@ -8,6 +8,9 @@
 </div>
 
 <p align="center">
+  <a href="https://plensialukosi.com">
+    <img src="https://img.shields.io/badge/Portfolio-Click%20the%20tabs-217346?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Portfolio website">
+  </a>
   <a href="https://www.linkedin.com/in/plensia-lukosi/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
@@ -55,7 +58,7 @@ Click any row to open the write-up.
 
 | | Project | Headline | Stack |
 |:--:|:--|:--|:--|
-| 🕵️ | **[PaySim Fraud Detection](https://github.com/Plensia/PaySim-Fraud-Analysis)** | **97.7% of fraud caught, zero false positives** across 6.36M transactions | `Python` `PostgreSQL` `Power BI` |
+| 🕵️ | **[PaySim Fraud Detection](https://github.com/Plensia/PaySim-Fraud-Analysis)** | **97.7% of fraud caught, zero false positives** across 6.36M simulated transactions | `Python` `PostgreSQL` `Power BI` |
 | 🏭 | **[Maven Fuzzy Factory](https://github.com/Plensia/maven-fuzzy-factory-etl)** | **1.2M+ rows**, incremental ETL → 5 dbt marts → dashboard, containerized | `Python` `PostgreSQL` `dbt` `Docker` |
 | 📈 | **[LinkedIn Content Performance](https://github.com/Plensia/linkedin-content-performance-analysis)** | Loudest posts ≠ best posts — recap content converted at **39.5%** | `Excel` |
 | ☕ | **[Coffee Taste Test](https://github.com/Plensia/great-american-coffee-taste-analysis)** | Stated preference survived the blind test, across **4,023** respondents | `Power BI` `Power Query` |
@@ -119,14 +122,12 @@ Click any row to open the write-up.
 
 <br>
 
-<!-- 🟢 NEW: CURRENTLY LOOKING FOR (Instant Scannable Badge Style) -->
+<!-- 🟢 NEW: CONTACT -->
 <div align="center">
   <br>
   <p>
-    <img src="https://img.shields.io/badge/🔍%20Open%20for%20Hire!-14B8A6?style=for-the-badge&logoColor=white" alt="Open for Hire" />
     <img src="https://img.shields.io/badge/Data%20Analyst-181717?style=for-the-badge&logo=github&logoColor=white" alt="Data Analyst" />
     <img src="https://img.shields.io/badge/Location-Dar%20es%20Salaam-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-    <img src="https://img.shields.io/badge/Remote-Yes-1DB954?style=for-the-badge&logo=icloud&logoColor=white" alt="Remote" />
   </p>
   
   <p>
