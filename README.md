@@ -97,9 +97,9 @@ Click any row to open the write-up.
       <h3>🏗️ Stage 2: Engineer</h3>
       <p><em>In progress</em></p>
       <p align="left">
-        🔨 Building ETL pipelines (dbt, Airflow)<br>
+        🔨 Building ETL pipelines with Python and dbt<br>
         🐳 Containerizing with Docker<br>
-        ☁️ Moving workflows to the cloud (AWS/Azure)
+        ⏭️ Next: Microsoft Fabric
       </p>
     </td>
     <td align="center" width="33%" style="border: 1px solid #FFD700; border-radius: 10px; padding: 15px;">
